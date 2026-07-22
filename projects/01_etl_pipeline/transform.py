@@ -48,3 +48,10 @@ def save_clean(df: pd.DataFrame) -> Path:
     df.to_csv(output_path, index=False)
     print(f"Saved {len(df)} rows to {output_path}")
     return output_path
+
+
+if __name__ == "__main__":
+    raw = load_raw()
+    df = transform(raw)
+    save_clean(df)
+    print(df.head(10))
