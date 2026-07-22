@@ -43,3 +43,8 @@ def save_raw(data: list[dict]) -> Path:
         json.dump(data, f, indent=2)
     print(f"Saved raw data to {output_path}")
     return output_path
+
+
+if __name__ == "__main__":
+    raw_data = extract_weather(CITIES)
+    save_raw(raw_data)
