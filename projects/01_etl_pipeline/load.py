@@ -41,3 +41,7 @@ def main():
     load_dimensions(df, engine)
     load_facts(df, engine)
     print(f"Loaded {len(df)} records into data warehouse")
+
+
+if __name__ == "__main__":
+    main()
