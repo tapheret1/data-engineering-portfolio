@@ -1,8 +1,10 @@
 """Tests for the transform module."""
 
+from importlib import import_module
+
 import pandas as pd
 
-from projects.etl_pipeline.transform import transform
+transform = import_module('projects.01_etl_pipeline.transform').transform
 
 
 SAMPLE_RAW = [
